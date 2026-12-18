@@ -103,7 +103,7 @@ jobs:
               s.setJavaScriptEnabled(true);
               s.setDomStorageEnabled(true);
               webView.setWebViewClient(new WebViewClient());
-              webView.loadUrl("https://EXAMPLE.COM");
+              webView.loadUrl("file:///android_asset/hinterkaifeck_app.html");
               setContentView(webView);
             }
           }
